@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there 👋
 
 # I'm Devansh Verma
 
@@ -6,7 +6,7 @@ A passionate B.Tech Computer Science student at IIIT Lucknow, exploring Machine 
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
 - 🎓 Sophomore at Indian Institute of Information Technology, Lucknow
 - 💻 Competitive Programmer: Codeforces Expert | LeetCode 1000+ problems solved
@@ -16,7 +16,7 @@ A passionate B.Tech Computer Science student at IIIT Lucknow, exploring Machine 
 
 ---
 
-### 🧠 Languages & Technologies I Know
+## 🧠 Languages & Technologies I Know
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,ts,html,css,react,nextjs,nodejs,fastapi,git,github,vscode" />
@@ -24,7 +24,7 @@ A passionate B.Tech Computer Science student at IIIT Lucknow, exploring Machine 
 
 ---
 
-### 📌 Featured Projects
+## 📌 Featured Projects
 
 - **HeatGuard AI** — AI-based heat and wet-bulb forecasting platform  
 - **SmartProcure AI** — ML-powered procurement and demand prediction system  
@@ -33,33 +33,21 @@ A passionate B.Tech Computer Science student at IIIT Lucknow, exploring Machine 
 
 ---
 
-### 📊 GitHub Stats
+## 🏆 Competitive Programming & Links
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=workbydevansh&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=workbydevansh&theme=tokyonight" height="160"/>
-</p>
+  <a href="https://codeforces.com/profile/boyzzz">
+    <img src="https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge&logo=codeforces" />
+  </a>
 
----
+  <a href="https://leetcode.com/u/vdevansh/">
+    <img src="https://img.shields.io/badge/LeetCode-1000%2B%20Solved-orange?style=for-the-badge&logo=leetcode" />
+  </a>
 
-### 🏆 Competitive Programming
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge&logo=codeforces" />
-  <img src="https://img.shields.io/badge/LeetCode-1000%2B%20Solved-orange?style=for-the-badge&logo=leetcode" />
-</p>
-
----
-
-### 🔗 Connect with me
-
-<p align="left">
   <a href="https://www.linkedin.com/in/devansh-verma-1957272b1">
     <img src="https://img.shields.io/badge/LinkedIn-Devansh%20Verma-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/workbydevansh">
-    <img src="https://img.shields.io/badge/GitHub-workbydevansh-black?style=for-the-badge&logo=github" />
-  </a>
+
   <a href="https://devansh-portfolio-hub.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-purple?style=for-the-badge&logo=vercel" />
   </a>
